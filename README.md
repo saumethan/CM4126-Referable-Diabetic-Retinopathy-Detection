@@ -1,6 +1,6 @@
 # Referable Diabetic Retinopathy Detection (Messidor-2)
 
-CM4126 Computer Vision coursework. A Keras notebook that classifies retinal fundus images as referable (DR grade 2 or above) or not referable. It trains a baseline CNN, improves on it with transfer learning (VGG16 and ResNet50), tests histogram equalisation and data augmentation, explains predictions with Grad-CAM, and compares the results with Pham et al. (CVPR 2026).
+CM4126 Computer Vision coursework. A notebook that classifies retinal fundus images as referable (DR grade 2 or above) or not referable. It trains a baseline CNN, improves on it with transfer learning (VGG16 and ResNet50), tests histogram equalisation and data augmentation, explains predictions with Grad-CAM, and compares the results with Pham et al. (CVPR 2026).
 
 ## Colab
 https://colab.research.google.com/github/saumethan/CM4126-Referable-Diabetic-Retinopathy-Detection/blob/main/CM4126%20-%20Referable%20Diabetic%20Retinopathy%20Detection%20-%20Ethan%20Saum.ipynb
