@@ -5,10 +5,6 @@ CM4126 Computer Vision coursework. A notebook that classifies retinal fundus ima
 ## Colab
 [https://colab.research.google.com/github/saumethan/CM4126-Referable-Diabetic-Retinopathy-Detection/blob/main/CM4126%20-%20Referable%20Diabetic%20Retinopathy%20Detection%20-%20Ethan%20Saum.ipynb](https://colab.research.google.com/github/saumethan/CM4126-Referable-Diabetic-Retinopathy-Detection/blob/main/CM4126%20-%20Referable%20Diabetic%20Retinopathy%20Detection%20-%20Ethan%20Saum.ipynb)
 
-## Files
-
-- `Computer_Vision_Coursework.ipynb`: the full notebook, with outputs saved.
-
 ## Data
 
 The dataset is not included in this repository.
